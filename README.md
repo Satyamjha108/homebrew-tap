@@ -2,6 +2,24 @@
 
 Official Homebrew tap for projects by **Satyam Kumar**.
 
+## Install Tare (macOS Storage Cleaner & CLI)
+
+Install the native SwiftUI app (also links the `tare` CLI automatically):
+
+```bash
+brew install --cask satyamjha108/tap/tare
+```
+
+Or install the standalone CLI only:
+
+```bash
+brew install satyamjha108/tap/tare-cli
+```
+
+Repository: https://github.com/Satyamjha108/tare-mac
+
+---
+
 ## Install Phone Link for Mac
 
 ```bash
