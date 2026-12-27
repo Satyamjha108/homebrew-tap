@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ruby:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Ruby syntax on Casks and Formulas
+        run: ruby -c Casks/*.rb Formula/*.rb
+      - name: Verify SHA256 pins are present
+        run: |
+          for f in Casks/*.rb Formula/*.rb; do
+            grep -q 'sha256 "' "$f" || { echo "Missing sha256 in $f"; exit 1; }
+          done
