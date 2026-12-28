@@ -34,3 +34,16 @@ brew install --cask phone-link-mac
 ```
 
 Repository: https://github.com/Satyamjha108/phone-link-mac
+
+---
+
+## Install MacLink Hotspot (macOS Proxy &amp; Helper CLI)
+
+Installs the dual-stack C proxy (`mac_wifi_bridge`), `wifi-bridge`, `wifi-bridge-wg`, and optional menu bar build scripts:
+
+```bash
+brew install satyamjha108/tap/maclink-hotspot
+```
+
+Website: https://satyamkumar.me/maclink-hotspot/  
+Repository: https://github.com/Satyamjha108/maclink-hotspot
