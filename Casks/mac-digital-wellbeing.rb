@@ -1,6 +1,6 @@
 cask "mac-digital-wellbeing" do
-  version "0.2.1"
-  sha256 "1dbb315c50b35941de8ce045ac889e7685d36c99b1249fb07c308d756da8c11b"
+  version "0.3.0"
+  sha256 "781b9e70e0db154e640d2fb010023dcd1cec1a2b4f656d4472f13655448acca3"
 
   url "https://github.com/Satyamjha108/mac-digital-wellbeing/releases/download/v#{version}/MacDigitalWellbeing-#{version}-arm64.zip"
   name "Mac Digital Wellbeing"
