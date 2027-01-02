@@ -1,6 +1,6 @@
 cask "portage" do
   version "0.1.0"
-  sha256 "9081e389534ad07615ded40171d13e6bafc92497c783fd41f09bbf11c411f32e"
+  sha256 "408c66dd2fd3dc109843143188cd93ec119b1f620d5b111d2243cd5a45038eca"
 
   url "https://github.com/Satyamjha108/portage/releases/download/v#{version}/Portage-#{version}.dmg",
       verified: "github.com/Satyamjha108/portage/"
